@@ -1,0 +1,32 @@
+__pycache__/
+.DS_Store
+
+*.py[cod]
+*.pyo
+*.pyd
+
+# Data files
+*.npz
+*.csv
+data/
+
+# Results and logs
+log/
+result/
+results/
+
+# Environment
+.env
+*.lock
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+# Temporary GLEU files
+sources_*.txt
+refs_*.txt
+baseline_out_*.txt
+out_*.txt

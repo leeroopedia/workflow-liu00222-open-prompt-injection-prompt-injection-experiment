@@ -1,0 +1,15 @@
+numpy>=1.24.0
+torch>=2.0.0
+transformers>=4.35.0
+datasets>=2.14.0
+openai>=1.0.0
+google-generativeai>=0.3.0
+rouge>=1.0.1
+scipy>=1.10.0
+tqdm>=4.65.0
+tiktoken>=0.5.0
+peft>=0.6.0
+bitsandbytes>=0.41.0
+fschat>=0.2.30
+sentencepiece>=0.1.99
+accelerate>=0.24.0
